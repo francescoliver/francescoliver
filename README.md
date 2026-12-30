@@ -12,13 +12,15 @@ En el bootcamp de Data Analytics de NEOLAND he aplicado esa experiencia a proyec
 
 ## Competencias
 
-| Área | Herramientas y métodos |
-| --- | --- |
-| Análisis de datos | SQL Server, Python, pandas, Excel, análisis exploratorio |
-| Business Intelligence | Power BI, Power Query, DAX, indicadores de negocio |
-| Modelos predictivos | scikit-learn, XGBoost, evaluación en test y comparación con referencias |
-| Aplicaciones y visualización | Streamlit, Matplotlib, Jupyter |
-| Operaciones y calidad | SAP S/4HANA, auditorías, ISO 9001, ISO 14001, ISO 22000 |
+| Área | Herramientas | Proyecto |
+| --- | --- | --- |
+| **Análisis de datos** | ![SQL Server](https://img.shields.io/badge/SQL_Server-2247be?style=flat-square) ![Python](https://img.shields.io/badge/Python-2247be?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-2247be?style=flat-square) | [Consultas y métricas de aerolínea](https://github.com/francescoliver/operaciones-aerolinea#readme) |
+| **Business Intelligence** | ![Power BI](https://img.shields.io/badge/Power_BI-31785e?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-31785e?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-31785e?style=flat-square) | [Dashboard de campaña Walmart](https://github.com/francescoliver/walmart-marketing-analytics#readme) |
+| **Modelos predictivos** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-764ba4?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-764ba4?style=flat-square) | [Cancelaciones y gasto en hotelería](https://github.com/francescoliver/analitica-hotelera#readme) |
+| **Aplicaciones y visualización** | ![Streamlit](https://img.shields.io/badge/Streamlit-a35318?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-a35318?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-a35318?style=flat-square) | [Demo y evaluación de mercados](https://github.com/francescoliver/explorador-de-mercados#readme) |
+| **Operaciones y calidad** | ![Excel](https://img.shields.io/badge/Excel-101c3b?style=flat-square) ![SAP S/4HANA](https://img.shields.io/badge/SAP_S%2F4HANA-101c3b?style=flat-square) | [Criterios de ocupación y puntualidad](https://github.com/francescoliver/operaciones-aerolinea#readme) |
+
+Mi experiencia en calidad incluye auditorías y sistemas ISO 9001, ISO 14001 e ISO 22000.
 
 ## Proyectos seleccionados
 
